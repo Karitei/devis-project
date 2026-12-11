@@ -5,7 +5,7 @@
 CREATE TABLE client(
     id          UUID           PRIMARY KEY,
     name        VARCHAR(50)    NOT NULL,
-    email       VARCHAR(255)    NOT NULL,
+    email       VARCHAR(255)   NOT NULL,
     company     VARCHAR(50),
     address      VARCHAR(255),
     created_at  TIMESTAMPTZ    NOT NULL,
