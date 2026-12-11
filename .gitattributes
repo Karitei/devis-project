@@ -1,0 +1,7 @@
+# Don't count Angular templates/styles toward the language stats
+*.html linguist-detectable=false
+*.css linguist-detectable=false
+*.scss linguist-detectable=false
+
+# Or exclude whole folders
+frontend/dist/** linguist-generated
